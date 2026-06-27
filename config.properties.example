@@ -1,0 +1,12 @@
+# Configuration de MitiO
+#
+# 1. Copiez ce fichier sous le nom "config.properties" (a la racine du projet).
+# 2. Renseignez votre cle d'API OpenWeatherMap.
+#    Une cle gratuite s'obtient sur https://openweathermap.org/api
+#
+# Le fichier "config.properties" est ignore par Git : votre cle reste privee.
+# Vous pouvez aussi definir ces valeurs via des variables d'environnement
+# du meme nom (elles sont prioritaires sur ce fichier).
+
+OPENWEATHER_API_KEY=votre_cle_api_ici
+OPENWEATHER_CITY=Paris

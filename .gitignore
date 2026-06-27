@@ -1,0 +1,27 @@
+# Artefacts de compilation
+build/
+out/
+bin/
+*.class
+
+# Gradle
+.gradle/
+
+# Environnements de developpement
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Systeme
+.DS_Store
+Thumbs.db
+
+# Configuration locale et secrets (ne jamais versionner)
+config.properties
+.env
+*.env
